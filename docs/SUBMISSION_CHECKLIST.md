@@ -1,0 +1,21 @@
+# Submission Checklist
+
+- [ ] Ubuntu server prepared.
+- [ ] Apache installed and running.
+- [ ] MySQL installed and running.
+- [ ] PHP and php-mysql installed.
+- [ ] Database created with `sudo mysql < database/setup.sql`.
+- [ ] Application tested with Apache/PHP.
+- [ ] Docker installed and tested.
+- [ ] Docker image builds successfully.
+- [ ] Docker container runs on port 8080.
+- [ ] Git repository initialized.
+- [ ] GitHub SSH connection tested.
+- [ ] Public GitHub repository created: `unix2026-restaurant-synonym`.
+- [ ] Bash upload script executed successfully.
+- [ ] Jenkins Pipeline created from the repository Jenkinsfile.
+- [ ] Jenkins agent can run Docker commands.
+- [ ] Jenkins build succeeds.
+- [ ] Jenkins deployment starts `restaurant-synonym`.
+- [ ] Application opens at `http://SERVER_IP:8080`.
+- [ ] A code change is pushed and the Jenkins job redeploys the application.

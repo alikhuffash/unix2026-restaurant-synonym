@@ -1,0 +1,24 @@
+UNIX Environment and Tools - Course Project 2026
+
+Project Name: Restaurant Synonym Finder
+Repository Name: unix2026-restaurant-synonym
+
+Student:
+Name: Ali Khuffash
+Student ID: 12112518
+GitHub Username: alikhuffash
+Team Members: None
+
+Application:
+A simple PHP/MySQL web application that asks the user for a restaurant-related word and returns a synonym stored in the database.
+
+Technologies used from the course material:
+- Ubuntu Linux
+- Apache
+- MySQL
+- PHP
+- Git
+- GitHub
+- Bash
+- Docker
+- Jenkins
